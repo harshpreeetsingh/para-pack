@@ -19,11 +19,11 @@ public final class IconShowcase extends View {
         orbit.setColor(0x365D84C4);
         orbit.setStrokeWidth(getResources().getDisplayMetrics().density);
         tiles = new Tile[] {
-                tile(R.drawable.custom_gemini, .26f, .28f, .22f, -13f),
-                tile(R.drawable.custom_fortnite, .75f, .27f, .23f, 12f),
-                tile(R.drawable.custom_dream_road, .24f, .72f, .23f, 10f),
-                tile(R.drawable.custom_kling_ai, .76f, .72f, .22f, -12f),
-                tile(R.drawable.custom_bump, .50f, .49f, .38f, -7f),
+                tile(R.drawable.claude, .26f, .28f, .22f, -13f),
+                tile(R.drawable.youtube, .75f, .27f, .23f, 12f),
+                tile(R.drawable.custom_pubg, .24f, .72f, .23f, 10f),
+                tile(R.drawable.custom_tiktok, .76f, .72f, .22f, -12f),
+                tile(R.drawable.custom_instagram, .50f, .49f, .38f, -7f),
         };
     }
 

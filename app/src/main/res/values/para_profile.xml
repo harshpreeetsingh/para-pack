@@ -1,0 +1,17 @@
+<resources>
+    <string name="para_github">GitHub</string>
+    <string name="para_instagram">Instagram</string>
+    <string name="para_linkedin">LinkedIn</string>
+    <string name="para_profile_unavailable">No app is available to open this profile.</string>
+
+    <string-array name="para_faq_questions">
+        <item>How do I apply Para Pack?</item>
+        <item>How do I find an icon?</item>
+        <item>Why does an icon look different?</item>
+    </string-array>
+    <string-array name="para_faq_answers">
+        <item>Tap Apply pack and choose your launcher. You can also select Para Pack in a compatible launcher’s appearance settings.</item>
+        <item>Tap Browse icons, then use search. Tap any icon to preview it.</item>
+        <item>Para Pack replaces only apps with a matching icon. Your launcher may still reshape or tint other apps. Check its appearance settings for icon shape and themed icons.</item>
+    </string-array>
+</resources>

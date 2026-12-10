@@ -550,23 +550,9 @@
   <item component="ComponentInfo{com.google.android.apps.messaging/com.google.android.apps.messaging.ui.ConversationListActivity}" drawable="remaining_com_google_android_apps_messaging" />
   <item component="ComponentInfo{com.google.android.apps.photos/com.google.android.apps.photos.home.HomeActivity}" drawable="remaining_com_google_android_apps_photos" />
   <item component="ComponentInfo{com.google.android.apps.tachyon/com.google.android.apps.tachyon.MainActivity}" drawable="remaining_com_google_android_apps_tachyon" />
-  <item component="ComponentInfo{com.google.android.calculator/com.android.calculator2.Calculator}" drawable="remaining_com_google_android_calculator" />
-  <item component="ComponentInfo{com.google.android.calendar/com.android.calendar.AllInOneActivity}" drawable="remaining_com_google_android_calendar" />
-  <item component="ComponentInfo{com.google.android.contacts/com.android.contacts.activities.PeopleActivity}" drawable="remaining_com_google_android_contacts" />
-  <item component="ComponentInfo{com.google.android.deskclock/com.android.deskclock.DeskClock}" drawable="remaining_com_google_android_deskclock" />
   <item component="ComponentInfo{com.google.android.dialer/com.google.android.dialer.extensions.GoogleDialtactsActivity}" drawable="remaining_com_google_android_dialer" />
-  <item component="ComponentInfo{com.google.android.play.games/com.google.android.gms.games.ui.destination.main.MainActivity}" drawable="remaining_com_google_android_play_games" />
-  <item component="ComponentInfo{com.google.android.apps.nbu.files/com.google.android.apps.nbu.files.home.HomeActivity}" drawable="remaining_com_google_android_apps_nbu_files" />
-  <item component="ComponentInfo{com.google.android.apps.safetyhub/com.google.android.apps.safetyhub.LauncherActivity}" drawable="remaining_com_google_android_apps_safetyhub" />
-  <item component="ComponentInfo{com.google.android.apps.wellbeing/com.google.android.apps.wellbeing.settings.LauncherActivity}" drawable="remaining_com_google_android_apps_wellbeing" />
   <item component="ComponentInfo{com.google.android.keep/com.google.android.keep.activities.BrowseActivity}" drawable="remaining_com_google_android_keep" />
-  <item component="ComponentInfo{com.nothing.essentialapps/com.nothing.essentialapps.MainActivity}" drawable="remaining_com_nothing_essentialapps" />
-  <item component="ComponentInfo{com.nothing.gallery/com.nothing.gallery.activity.EntryActivity}" drawable="remaining_com_nothing_gallery" />
-  <item component="ComponentInfo{com.nothing.glyph/com.nothing.glyph.MainActivity}" drawable="remaining_com_nothing_glyph" />
-  <item component="ComponentInfo{com.nothing.ntessentialspace/com.nothing.ntessentialspace.MainActivity}" drawable="remaining_com_nothing_ntessentialspace" />
-  <item component="ComponentInfo{com.nothing.weather/com.nothing.weather.ui.main.MainActivity}" drawable="remaining_com_nothing_weather" />
   <item component="ComponentInfo{com.adanione.android/com.adani_airport_mobile.MainActivityDefault}" drawable="adani" />
-  <item component="ComponentInfo{com.junkfood.seal/com.junkfood.seal.MainActivity}" drawable="remaining_com_junkfood_seal" />
   <item component="ComponentInfo{com.nothing.camera/com.nothing.camera.activity.CameraActivity}" drawable="custom_ios_camera" />
   <item component="ComponentInfo{com.android.settings/com.android.settings.Settings}" drawable="custom_ios_settings" />
   <item component="ComponentInfo{com.android.stk/com.android.stk.StkMain}" drawable="custom_airtel_alert" />

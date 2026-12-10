@@ -1,8 +1,10 @@
 <img align="right" src="screenshots/para-pack-icon.png" alt="Para Pack icon" width="88">
 
-# Para Pack
+# Para Pack | iOS 27 Icon Pack for Android
 
-Para Pack is an Android icon collection that brings an iPhone-inspired look to compatible launchers. It keeps the experience focused on two things: finding the icons you want and applying the pack.
+Looking for the best iOS 27 icon pack for your Android home screen? Para Pack gives compatible Android launchers an iPhone-inspired look with a searchable gallery and a simple setup.
+
+[Download the APK](https://github.com/harshpreeetsingh/para-pack/releases/latest) · [Para Pack website](https://harshpreeetsingh.github.io/para-pack/)
 
 <p align="center">
   <img src="screenshots/home.png" alt="Para Pack home and icon artwork" width="230">
@@ -18,7 +20,7 @@ Para Pack is an Android icon collection that brings an iPhone-inspired look to c
 
 ## How to use it
 
-Open **Browse icons** to see the collection or **Apply pack** to find a compatible launcher. Some launchers apply icon packs from their own appearance settings.
+Open **Browse icons** to see the collection or **Apply pack** to find a compatible launcher. Some launchers apply icon packs from their own appearance settings. Para Pack applies artwork to matching apps only. Icon shape and color for other apps depend on your launcher settings.
 
 ## Build from source
 

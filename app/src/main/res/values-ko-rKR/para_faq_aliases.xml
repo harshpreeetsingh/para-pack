@@ -1,0 +1,4 @@
+<resources>
+    <item type="array" name="questions">@array/para_faq_questions</item>
+    <item type="array" name="answers">@array/para_faq_answers</item>
+</resources>

@@ -1,3 +1,5 @@
+<img align="right" src="screenshots/para-pack-icon.png" alt="Para Pack icon" width="88">
+
 # Para Pack
 
 Para Pack is an Android icon collection that brings an iPhone-inspired look to compatible launchers. It keeps the experience focused on two things: finding the icons you want and applying the pack.

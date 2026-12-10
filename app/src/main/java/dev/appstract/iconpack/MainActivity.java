@@ -20,7 +20,9 @@ public class MainActivity extends Activity {
 
         WindowCompat.setDecorFitsSystemWindows(getWindow(), false);
         setContentView(R.layout.para_home);
-        ViewCompat.setOnApplyWindowInsetsListener(findViewById(R.id.para_root), (view, insets) -> {
+        var root = findViewById(R.id.para_root);
+        root.setBackground(new ParaWallpaper(getResources(), 0x66080F29));
+        ViewCompat.setOnApplyWindowInsetsListener(root, (view, insets) -> {
             var safeArea = insets.getInsets(
                     WindowInsetsCompat.Type.systemBars() | WindowInsetsCompat.Type.displayCutout());
             view.setPadding(safeArea.left, safeArea.top, safeArea.right, safeArea.bottom);

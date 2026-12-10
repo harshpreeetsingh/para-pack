@@ -75,4 +75,11 @@
     <color name="wallpaperStatusBar">@color/wallpaperToolbar</color>
     <color name="wallpaperToolbar">#66000000</color>
 
+    <color name="para_midnight">#080F29</color>
+    <color name="para_surface">#142A55</color>
+    <color name="para_surface_raised">#213E72</color>
+    <color name="para_border">#52678B</color>
+    <color name="para_silver">#E4E6ED</color>
+    <color name="para_muted_silver">#C1CBE0</color>
+    <color name="para_highlight">#BFCDEA</color>
 </resources>

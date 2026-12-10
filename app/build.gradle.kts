@@ -10,8 +10,8 @@ android {
         applicationId = "com.harsh.personaliosiconpack"
         minSdk = 21
         targetSdk = 36
-        versionCode = 53
-        versionName = "5.0.50"
+        versionCode = 56
+        versionName = "5.0.53"
         // Keep app/src/main/res/xml/themeinfo.xml in sync (Atom Launcher metadata).
         multiDexEnabled = true
     }

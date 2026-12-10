@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Version fields must match app/build.gradle.kts defaultConfig (used by Atom Launcher). -->
+<themeInfo>
+
+    <packageName>com.harsh.personaliosiconpack</packageName>
+    <versionName>5.0.50</versionName>
+    <versionCode>53</versionCode>
+    <themeName>Para Pack</themeName>
+
+    <themePointColor>#94E4C8</themePointColor>
+    <themePreview img1="preview1" />
+    <preview img1="preview1" />
+
+</themeInfo>

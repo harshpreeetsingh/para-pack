@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="changelog_date"></string>
+    <string-array name="changelog">
+        <item>New Para Pack home screen.</item>
+    </string-array>
+</resources>

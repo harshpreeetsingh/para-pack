@@ -1,0 +1,20 @@
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    tools:targetApi="25">
+
+    <shortcut
+        android:enabled="true"
+        android:icon="@drawable/ic_shortcut_apply"
+        android:shortcutId="nav_apply"
+        android:shortcutShortLabel="@string/navigation_view_apply">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:targetClass="dev.appstract.iconpack.MainActivity"
+            android:targetPackage="com.harsh.personaliosiconpack">
+            <extra
+                android:name="position"
+                android:value="1" />
+        </intent>
+    </shortcut>
+
+</shortcuts>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" tools:ignore="MissingTranslation">
+
+    <!-- YOUR ICON PACK NAME -->
+    <string name="app_name">Para Pack</string>
+
+    <string name="theme_title">Para Pack</string>
+    <string name="theme_name">Para Pack</string>
+
+    <string name="theme_author">Personal collection</string>
+    <string name="developer_name">Personal collection</string>
+    <string name="developerName">Personal collection</string>
+    <string name="authorName">Personal collection</string>
+
+    <string name="authorLink"></string>
+    <string name="developer_link"></string>
+
+    <string name="theme_description">Full-colour app icons from official Apple App Store artwork.</string>
+    <string name="theme_info">Full-color Android icon pack.</string>
+    <string name="theme_ad_msg">Full-color Android icon pack.</string>
+
+    <string name="theme_feature">feature</string>
+
+    <string name="theme_preview1">preview1</string>
+    <string name="theme_preview2">preview2</string>
+
+    <string name="iconpack">com.harsh.personaliosiconpack</string>
+
+</resources>

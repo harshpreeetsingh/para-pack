@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Para.Home" parent="android:style/Theme.Material.NoActionBar">
+        <item name="android:windowBackground">#0E1220</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+    <style name="Para.Action" parent="">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:minHeight">54dp</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:textSize">16sp</item>
+    </style>
+    <string name="para_collection">Android icon collection</string>
+    <string name="para_apply">Apply pack</string>
+    <string name="para_browse">Browse icons</string>
+    <dimen name="para_grid_edge_inset">14dp</dimen>
+    <dimen name="para_grid_icon_inset">14dp</dimen>
+    <dimen name="para_grid_row_inset">8dp</dimen>
+    <dimen name="para_grid_label_gap">5dp</dimen>
+</resources>

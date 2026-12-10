@@ -1,0 +1,12 @@
+.gradle/
+.idea/
+.kotlin/
+**/build/
+local.properties
+*.iml
+.DS_Store
+*.jks
+*.keystore
+keystore.properties
+app/src/main/assets/appfilter.xml
+app/src/main/assets/drawable.xml
